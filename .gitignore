@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# App data: uploaded photos, databases, indexes, the signing secret
+data/
+*.npz
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets
+.env
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+
+# Notebooks / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

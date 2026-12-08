@@ -1,0 +1,3 @@
+# Optional face-embedding backend (DDS_BACKEND=face)
+insightface>=0.7.3
+onnxruntime>=1.17
